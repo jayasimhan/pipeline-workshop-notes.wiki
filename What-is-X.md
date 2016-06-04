@@ -25,5 +25,16 @@ pushes data into elasticsearch.
 ### Airflow 
 It's by Airbnb. Linkedin and Spotify have similar software.
 
+### Beeline
+It's commandline tableau.
+
+### Presto + Kafka
+SparkSQL is constantly handling the node failure case. Presto doesn't do it. If a single node dies, the entire query dies.
+Optimized for Adhoc queries. Think of it as a replacement for Hive. you can query Kafka topics in realtime.
+
+
+
+
 Questions for the presenter
 1. 
+
